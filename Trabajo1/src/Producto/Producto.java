@@ -1,0 +1,21 @@
+package Producto;
+
+public class Producto {
+    private String nombre;
+    private double precio;
+
+    public Producto() {
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public void setPrecio(double precio) {
+        this.precio = precio;
+    }
+
+    public double getPrecio() {
+        return precio;
+    }
+}
